@@ -2,7 +2,7 @@ name: Cypress Dashboard
 
 on:
   push:
-    branches: [ "feature/cypress-dashboard" ]
+    branches: [ "cypress-dashboard" ]
 
 jobs:
   cypress-run:
